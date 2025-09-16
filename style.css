@@ -1,12 +1,12 @@
 
 .controller.xbox {
-    background: url(../base.png);
+    background: url(textures/base.png);
     background-size: 100%;
 }
 
-.xbox .white { background: url(../base.png); }
+.xbox .white { background: url(textures/base.png); }
 
-.xbox .trigger { background: url(../trigger.png); }
+.xbox .trigger { background: url(textures/trigger.png); }
 
 .xbox .abxy {
     position: absolute;
@@ -20,7 +20,7 @@
 
 .xbox .button {
     position: absolute;
-    background: url(../abxy.png);
+    background: url(textures/abxy.png);
     width: 48px;
     height: 48px;
 }
@@ -65,10 +65,10 @@
 
 .xbox .stick {
     position: absolute;
-    background: url(../stick);
+    background: url(textures/stick);
     background-position: -85px 0;
     height: 83px;
     width: 83px;
 }
 
-.xbox .bumper {  background: url(../bumper); }
+.xbox .bumper {  background: url(textures/bumper); }
